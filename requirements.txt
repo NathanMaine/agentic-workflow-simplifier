@@ -1,0 +1,2 @@
+# pure Python, no mandatory deps
+# add your LLM client lib if desired
