@@ -1,6 +1,5 @@
 # Agentic Workflow Simplifier
 
-> 10th Grade Explanation
 When a job is too big and complicated for one AI (like writing a whole report),
 this "Captain" AI breaks the job into small pieces and assigns them to different AI specialists
 so nobody gets confused or overwhelmed.
