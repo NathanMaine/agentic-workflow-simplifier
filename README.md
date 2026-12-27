@@ -4,6 +4,24 @@ When a job is too big and complicated for one AI (like writing a whole report),
 this "Captain" AI breaks the job into small pieces and assigns them to different AI specialists
 so nobody gets confused or overwhelmed.
 
+<!-- current-status:start -->
+## Current status (2026-12-27)
+
+**Changed in this update**
+
+- The run command in this README now starts the program as a module.
+- Updated `.gitignore`.
+
+**Checked**
+
+- Python 3.12 on macOS: dependencies install and the command produces a draft.
+
+**Not checked**
+
+- This repository has no automated tests.
+- No AI model is called; the output is produced by the code itself.
+<!-- current-status:end -->
+
 ## What This Is
 
 A tiny library to run agent workflows as graphs:
