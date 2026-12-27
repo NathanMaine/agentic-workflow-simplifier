@@ -5,7 +5,9 @@ this "Captain" AI breaks the job into small pieces and assigns them to different
 so nobody gets confused or overwhelmed.
 
 <!-- current-status:start -->
-## Current status (2026-12-27)
+## Current status
+
+Last update applied: 2026-12-27.
 
 **Changed in this update**
 
