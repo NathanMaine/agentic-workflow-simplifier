@@ -34,5 +34,5 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 
-python src/main.py "Write a short report about caching."
+python -m src.main "Write a short report about caching."
 ```
